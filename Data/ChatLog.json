@@ -1,0 +1,154 @@
+[
+    {
+        "role": "user",
+        "content": "hi"
+    },
+    {
+        "role": "assistant",
+        "content": "Hi Vijay! How can I assist you today?"
+    },
+    {
+        "role": "user",
+        "content": "Tum."
+    },
+    {
+        "role": "assistant",
+        "content": "I think you meant to say \"Tum kaise ho?\" which means \"How are you?\" in Hindi. I'm doing great, thanks for asking!"
+    },
+    {
+        "role": "user",
+        "content": "Hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello back to you, Vijay!"
+    },
+    {
+        "role": "user",
+        "content": "Bhosdi."
+    },
+    {
+        "role": "assistant",
+        "content": "I think you might be trying to say something in Hindi, but I'm a polite AI, and I don't think that's a nice word. Let's focus on having a respectful conversation instead!"
+    },
+    {
+        "role": "user",
+        "content": "Hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello again, Vijay! Is there something on your mind that you'd like to talk about or ask?"
+    },
+    {
+        "role": "user",
+        "content": "Who is president of india?"
+    },
+    {
+        "role": "assistant",
+        "content": "According to the latest information, the President of India is Smt. Droupadi Murmu. She was sworn in as the 15th President of India on 25 July, 2022."
+    },
+    {
+        "role": "user",
+        "content": "Aaj ki date kya hai."
+    },
+    {
+        "role": "assistant",
+        "content": "The date today is June 26, 2025."
+    },
+    {
+        "role": "user",
+        "content": "Free fire india kab aaega."
+    },
+    {
+        "role": "assistant",
+        "content": "According to the latest information, Free Fire India is expected to launch in 2025, but an official launch date has not been announced yet. However, based on the search results, it seems that the launch is likely to happen soon."
+    },
+    {
+        "role": "user",
+        "content": "Suji ka gana."
+    },
+    {
+        "role": "assistant",
+        "content": "You're thinking of the popular Indian rapper, Sidhu Moose Wala's song \"Suji Vaaris\"!"
+    },
+    {
+        "role": "user",
+        "content": "Virat kohli."
+    },
+    {
+        "role": "assistant",
+        "content": "Virat Kohli! According to the search results, Virat Kohli is an Indian international cricketer who plays ODI cricket for the national team and is a former captain in all formats. He is a right-handed batsman and occasional right-arm medium pace bowler. He has won ten ICC Awards, making him the most awarded player in international cricket history."
+    },
+    {
+        "role": "user",
+        "content": "Virat kohli search on."
+    },
+    {
+        "role": "assistant",
+        "content": "According to the latest search results, Virat Kohli is currently trending due to his recent performances in the cricket matches. His fans are actively discussing his batting style, his records, and his recent statements on social media."
+    },
+    {
+        "role": "user",
+        "content": "Yah hai virat."
+    },
+    {
+        "role": "assistant",
+        "content": "You're saying \"Yah hai Virat\" which means \"This is Virat\"!"
+    },
+    {
+        "role": "user",
+        "content": "Rohit sharma."
+    },
+    {
+        "role": "assistant",
+        "content": "Rohit Sharma! According to the search results, Rohit Sharma is an Indian international cricketer and the captain of the India national team in ODIs. He is also a former captain in Tests and T20Is. He is widely regarded as one of the greatest T20I opening batters of all time."
+    },
+    {
+        "role": "user",
+        "content": "Rohit sharma ke bare mein."
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, \u0930\u094b\u0939\u093f\u0924 \u0917\u0941\u0930\u0941\u0928\u093e\u0925 \u0936\u0930\u094d\u092e\u093e (Rohit Gurunath Sharma) was born on 30 April 1987. He is an Indian international cricketer and the captain of the India national team in ODIs. He is widely regarded as one of the greatest T20I opening batters of all time."
+    },
+    {
+        "role": "user",
+        "content": "Rohit sharma ke bare mein."
+    },
+    {
+        "role": "assistant",
+        "content": "According to the search results, \u0930\u094b\u0939\u093f\u0924 \u0917\u0941\u0930\u0941\u0928\u093e\u0925 \u0936\u0930\u094d\u092e\u093e (Rohit Gurunath Sharma) was born on 30 April 1987. He is an Indian international cricketer and the captain of the India national team in ODIs. He is also a former captain in Tests and T20Is. He is widely regarded as one of the greatest T20I opening batters of all time."
+    },
+    {
+        "role": "user",
+        "content": "Veri good."
+    },
+    {
+        "role": "assistant",
+        "content": "Thank you, Vijay!"
+    },
+    {
+        "role": "user",
+        "content": "Aur kam karo."
+    },
+    {
+        "role": "assistant",
+        "content": "Ha ha, okay! I'll keep working!"
+    },
+    {
+        "role": "user",
+        "content": "Hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello again, Vijay!"
+    },
+    {
+        "role": "user",
+        "content": "Hello."
+    },
+    {
+        "role": "assistant",
+        "content": "Hello once more, Vijay!"
+    }
+]
